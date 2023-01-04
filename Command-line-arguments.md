@@ -10,3 +10,7 @@ Restarts all OctoPrint instances that are defined in /etc/octoprint_instances
 Ignores camera serial numbers and forces the use of physical USB ports when setting up udev rules. Useful when you have multiple webcams that have duplicate serial numbers.
 ### picam
 OctoPi only. Sets up the next camera using /dev/camera0 which is a default device for RPiCam. This may change in more recent versions of OctoPi that use libcamera.
+### replace
+Replaces an existing printer udev rule with a new rule. Please note, this currently only works when replacing a serial numbered printer with another serial numbered printer (or non-serial numbered with non-serial numbered)
+### backup
+Backs up all instances defined in /etc/octoprint_instances. This effectively  just makes a gzipped tarball of the instance base directory (/home/$USER/.instancename)
